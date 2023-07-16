@@ -1,5 +1,5 @@
-this wiki is for clarity to the people working on this project
+This is sort of a personal project started by me (Gohith Reddy) and Jude Saloum.
 
-- memory.csv is to store the values for the AI so that it has persistence
-- __init__.py is empty but should still be kept as it allows the project to import functions from other python files
-- commandline_ui should be the same as the gui, except mostly used for testing so that we can go through the testing process faster
+We started it because we believe that the best way to learn is to do. We wanted to learn some of the most talked about technology that we knew of the time: AI. We wanted to predict the stock market because it would allow us to fulfill our dreams of not having to work and getting to retire early.
+
+I'll be trying to explain some of the different aspects of the projects including what each of the folders does
