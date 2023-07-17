@@ -17,7 +17,7 @@ It holds the various models that we've used and tested.
 - `variable/` holds model weights for (I think) the `Multivariate_Time_Series_LSTM/`
 
 # Web_Scraping
-This is where all of the news data collection occurs. This portion can go into a lot more depth, so look at it's page for more details.
+This is where all of the news data collection occurs.
 - `APIs.py` defines a bunch of functions like `get_nyt()`, `get_guardian()` which are used to help use their respective APIs to get news Headlines and Lead Paragraphs.
 - `Formating_the_APIs.py` uses the functions defined in `APIs.py` to call the news organization's APIs which are then formatted into a dictionary that uses dates as its key and a list of all of the article data as the value. This is saved as a JSON file.
 - `Statistics.py` defines many statistics functions. This was originally designed as a way to incorporate transfer learning in our model to pass data from our Sentiment Analysis model to the `Multivariate_Time_Series_LSTM/`. This will likely be removed in the future as transfer learning seems to be less effective.
