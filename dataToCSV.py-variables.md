@@ -45,5 +45,16 @@ dates_of_the_stock = {
 }
 ```
 - turns the keys into `list_of_stock_dates` on line 88 which is a list of the keys/dates
+# articles_and_stock_price
+- defined on line 98
+- this is a 3d array of `[[ dict of certain date's articles, same date's stock prices]]` where the articles and stock prices are lists as well
+- Ex:
+```
+articles_and_stock_price = [ 
+                           [ { 'org1': [ that date1's articles ] } , [100, 80, 100] ],
+                           [ { 'org2': [ that date2's articles ] } , [120, 90, 120] ]
+                           ]
+```
+
 
 
